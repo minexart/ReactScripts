@@ -1,0 +1,31 @@
+[
+    {"id":1, 
+    "name":"Cotton T Shirt",
+    "price": 40,
+    "description": "Soft Cotton t shirt for everyday wear"
+    },
+
+    {"id":2, 
+    "name":"Denim Jeans",
+    "price": 60,
+    "description": "Classic blue denim jeans"
+    },
+
+    {"id":3, 
+    "name":"Sport Jacket",
+    "price": 120,
+    "description": "Lightweight jacket for outdoor activities"
+    },
+
+    {"id":4, 
+    "name":"Hoodie",
+    "price": 80,
+    "description": "Comfortable hoodie for cool weather"
+    },
+
+    {"id":5, 
+    "name":"Summer Dress",
+    "price": 130,
+    "description": "Elegant dress for summer days"
+    }
+]
